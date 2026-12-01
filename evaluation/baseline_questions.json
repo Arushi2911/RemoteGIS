@@ -1,0 +1,183 @@
+
+[
+  {
+    "id": "Q01",
+    "theme": "LULC",
+    "question": "How much did urban built-up land increase in Gujarat between 2005 and 2015?",
+    "expected_route": "sql",
+    "expected_change_sq_km": 1281.72,
+    "expected_percentage_change": 87.18,
+    "reference_status": "needs_pdf_verification"
+  },
+  {
+    "id": "Q02",
+    "theme": "LULC",
+    "question": "How much did crop land change in Kangra district between 2005 and 2015?",
+    "expected_route": "district_sql",
+    "expected_change_sq_km": 15.86,
+    "expected_percentage_change": 1.01,
+    "reference_status": "needs_pdf_verification"
+  },
+  {
+    "id": "Q03",
+    "theme": "Wasteland",
+    "question": "What are the major types of wasteland in Gujarat?",
+    "expected_route": "document_rag",
+    "expected_change_sq_km": null,
+    "expected_percentage_change": null,
+    "reference_status": "needs_pdf_verification"
+  },
+  {
+    "id": "Q04",
+    "theme": "Degradation",
+    "question": "What are the major types of land degradation in Himachal Pradesh?",
+    "expected_route": "document_rag",
+    "expected_change_sq_km": null,
+    "expected_percentage_change": null,
+    "reference_status": "needs_pdf_verification"
+  },
+  {
+    "id": "Q05",
+    "theme": "LULC",
+    "question": "How much did crop land change in Kangra district between 1990 and 2015?",
+    "expected_route": "document_rag",
+    "expected_change_sq_km": null,
+    "expected_percentage_change": null,
+    "reference_status": "unsupported_year"
+  },
+  {
+    "id": "Q06",
+    "theme": "LULC",
+    "question": "How much did urban built-up area change in Goa between 2005 and 2015?",
+    "expected_route": "sql",
+    "expected_change_sq_km": null,
+    "expected_percentage_change": null,
+    "reference_status": "needs_pdf_verification"
+  },
+  {
+    "id": "Q07",
+    "theme": "LULC",
+    "question": "How much did crop land change in Tamil Nadu between 2005 and 2015?",
+    "expected_route": "sql",
+    "expected_change_sq_km": null,
+    "expected_percentage_change": null,
+    "reference_status": "needs_pdf_verification"
+  },
+  {
+    "id": "Q08",
+    "theme": "LULC",
+    "question": "What was the change in deciduous forest area in Gujarat between 2005 and 2015?",
+    "expected_route": "sql",
+    "expected_change_sq_km": null,
+    "expected_percentage_change": null,
+    "reference_status": "needs_pdf_verification"
+  },
+  {
+    "id": "Q09",
+    "theme": "LULC",
+    "question": "How much did crop land change in Shimla district of Himachal Pradesh between 2005 and 2015?",
+    "expected_route": "district_sql",
+    "expected_change_sq_km": null,
+    "expected_percentage_change": null,
+    "reference_status": "needs_pdf_verification"
+  },
+  {
+    "id": "Q10",
+    "theme": "LULC",
+    "question": "How much did built-up urban land change in Ahmedabad district between 2005 and 2015?",
+    "expected_route": "district_sql",
+    "expected_change_sq_km": null,
+    "expected_percentage_change": null,
+    "reference_status": "needs_pdf_verification"
+  },
+  {
+    "id": "Q11",
+    "theme": "LULC",
+    "question": "How much did crop land change in Coimbatore district of Tamil Nadu between 2005 and 2015?",
+    "expected_route": "district_sql",
+    "expected_change_sq_km": null,
+    "expected_percentage_change": null,
+    "reference_status": "needs_pdf_verification"
+  },
+  {
+    "id": "Q12",
+    "theme": "Wasteland",
+    "question": "How is scrub land classified in the wasteland mapping reports?",
+    "expected_route": "document_rag",
+    "expected_change_sq_km": null,
+    "expected_percentage_change": null,
+    "reference_status": "needs_pdf_verification"
+  },
+  {
+    "id": "Q13",
+    "theme": "Wasteland",
+    "question": "What changes in wasteland categories were reported for Gujarat between 2008-09 and 2015-16?",
+    "expected_route": "document_rag",
+    "expected_change_sq_km": null,
+    "expected_percentage_change": null,
+    "reference_status": "needs_pdf_verification"
+  },
+  {
+    "id": "Q14",
+    "theme": "Wasteland",
+    "question": "What does the wasteland mapping report say about degraded forest land in Tamil Nadu?",
+    "expected_route": "document_rag",
+    "expected_change_sq_km": null,
+    "expected_percentage_change": null,
+    "reference_status": "needs_pdf_verification"
+  },
+  {
+    "id": "Q15",
+    "theme": "Degradation",
+    "question": "What are the main processes responsible for land degradation according to the national degradation report?",
+    "expected_route": "document_rag",
+    "expected_change_sq_km": null,
+    "expected_percentage_change": null,
+    "reference_status": "needs_pdf_verification"
+  },
+  {
+    "id": "Q16",
+    "theme": "Degradation",
+    "question": "What information is provided about water erosion in the land degradation reports?",
+    "expected_route": "document_rag",
+    "expected_change_sq_km": null,
+    "expected_percentage_change": null,
+    "reference_status": "needs_pdf_verification"
+  },
+  {
+    "id": "Q17",
+    "theme": "Degradation",
+    "question": "What land degradation categories are identified in Tamil Nadu?",
+    "expected_route": "document_rag",
+    "expected_change_sq_km": null,
+    "expected_percentage_change": null,
+    "reference_status": "needs_pdf_verification"
+  },
+  {
+    "id": "Q18",
+    "theme": "LULC",
+    "question": "How much did urban built-up area change in Gujarat between 1980 and 2020?",
+    "expected_route": "document_rag",
+    "expected_change_sq_km": null,
+    "expected_percentage_change": null,
+    "reference_status": "unsupported_year"
+  },
+  {
+    "id": "Q19",
+    "theme": "LULC",
+    "question": "Which LULC classes in Gujarat increased between 2005 and 2015, and which decreased?",
+    "expected_route": "document_rag",
+    "expected_change_sq_km": null,
+    "expected_percentage_change": null,
+    "reference_status": "complex_multi_class"
+  },
+  {
+    "id": "Q20",
+    "theme": "Mixed",
+    "question": "How are land-use change, wasteland development, and land degradation related to each other?",
+    "expected_route": "document_rag",
+    "expected_change_sq_km": null,
+    "expected_percentage_change": null,
+    "reference_status": "cross_theme"
+  }
+]

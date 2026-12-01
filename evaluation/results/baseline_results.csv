@@ -1,0 +1,46 @@
+id,theme,question,expected_route,actual_route,route_correct,response_time_seconds,api_success,reference_status,expected_change_sq_km,expected_percentage_change,answer,sources,warnings
+Q01,LULC,How much did urban built-up land increase in Gujarat between 2005 and 2015?,sql,sql,True,2.13,True,needs_pdf_verification,1281.72,87.18,"Builtup,Urban in Gujarat increased from 1,470.19 sq. km in 2005-2006 to 2,751.91 sq. km.
+
+Absolute change: +1,281.72 sq. km.
+Percentage change: +87.18%.","[{""id"": 1, ""source_pdf"": ""collection\\raw\\states\\Gujarat\\2005-2006\\LULC\\chart.pdf"", ""page"": null, ""state"": ""Gujarat"", ""year"": ""2005-2006"", ""theme"": ""LULC""}, {""id"": 2, ""source_pdf"": ""collection\\raw\\states\\Gujarat\\2015-2016\\LULC\\chart.pdf"", ""page"": null, ""state"": ""Gujarat"", ""year"": ""2015-2016"", ""theme"": ""LULC""}]",[]
+Q02,LULC,How much did crop land change in Kangra district between 2005 and 2015?,district_sql,district_sql,True,0.85,True,needs_pdf_verification,15.86,1.01,"Agriculture,Crop land in Kangra district, Himachal Pradesh, increased from 1,567.26 sq. km in 2005-2006 to 1,583.12 sq. km in 2015-2016.
+
+Absolute change: +15.86 sq. km.
+Percentage change: +1.01%.","[{""id"": 1, ""source_pdf"": ""collection/raw/states/Himachal_Pradesh/2005-2006/LULC/stat.pdf"", ""page"": null, ""state"": ""Himachal Pradesh"", ""year"": ""2005-2006"", ""theme"": ""LULC""}, {""id"": 2, ""source_pdf"": ""collection/raw/states/Himachal_Pradesh/2015-2016/LULC/stat.pdf"", ""page"": null, ""state"": ""Himachal Pradesh"", ""year"": ""2015-2016"", ""theme"": ""LULC""}]",[]
+Q03,Wasteland,What are the major types of wasteland in Gujarat?,document_rag,document_rag,True,35.18,True,needs_pdf_verification,,,"**Major types of wasteland reported for Gujarat**
+
+| Wasteland class | 2008‑09 (Sq. Km) | 2015‑16 (Sq. Km) |
+|-----------------|------------------|------------------|
+| Gullied and Ravinous | 338.66 | 218.2 |
+| Scrub land | 16,356.72 | 17,595.47 |
+| Waterlogged area | 23.88 | 92.11 |
+| Salt‑affected area | 1,129.73 | 763.52 |
+| Degraded forest | 2,041.06 | 2,762.69 |
+| Pastures/Grazing land | 15.2 | 16.6 |
+| Degraded land under plantation | 48.04 | 59.83 |
+| Sandy area | 67.72 | 95.86 |
+| Mining/Industrial | 14.13 | 120.39 |
+| Barren rocky | 72.92 | 15.71 |
+| Waste area | – | 120.39 |
+
+These classes represent the principal categories of wasteland identified in Gujarat for the years 2008‑09 and 2015‑16. The figures are taken directly from the state‑level wasteland charts in the provided PDFs.","[{""id"": 1, ""source_pdf"": ""states/Gujarat/2015-2016/Wasteland/chart.pdf"", ""page"": 1, ""state"": ""Gujarat"", ""year"": ""2015-2016"", ""theme"": ""Wasteland""}, {""id"": 2, ""source_pdf"": ""shared/wasteland.pdf"", ""page"": 14, ""state"": ""unknown"", ""year"": ""unknown"", ""theme"": ""wasteland""}, {""id"": 3, ""source_pdf"": ""states/Gujarat/2008/Wasteland/chart.pdf"", ""page"": 1, ""state"": ""Gujarat"", ""year"": ""2008"", ""theme"": ""Wasteland""}, {""id"": 4, ""source_pdf"": ""national/2015-2016/Degradation.pdf"", ""page"": 35, ""state"": ""unknown"", ""year"": ""2015-2016"", ""theme"": ""Degradation""}, {""id"": 5, ""source_pdf"": ""national/2015-2016/Degradation.pdf"", ""page"": 35, ""state"": ""unknown"", ""year"": ""2015-2016"", ""theme"": ""Degradation""}]","[{""warning"": ""This document-RAG answer contains numerical measurements that have not been independently verified against the structured database. Check the cited PDFs before relying on these values or comparisons.""}]"
+Q04,Degradation,What are the major types of land degradation in Himachal Pradesh?,document_rag,document_rag,True,35.2,True,needs_pdf_verification,,,"**Major types of land degradation reported for Himachal Pradesh (2015‑16)**  
+
+| Degradation class | Area (ha) | Notes |
+|--------------------|-----------|-------|
+| Sheet erosion – moderate | 17 436 | |
+| Sheet erosion – severe | 204 002 | |
+| Rills | 3 758 | |
+| Gullies | 27 309 | |
+| Ravines‑shallow | 40 624 | |
+| Ravines‑deep | 13 253 | |
+| Surface ponding – seasonal | 37 | |
+| Surface ponding – permanent | 164 464 | |
+| Frost heaving | 573 383 | |
+| Mining and dump areas | 1 429 | |
+| Brick kiln wastage | 368 | |
+| Barren rocky / riverine sands / sea | 173 851 | |
+| Stony waste ingress etc | 10 214 | |
+
+These categories are listed in the Himachal Pradesh land‑degradation chart for 2015‑16 [SOURCE 4].","[{""id"": 1, ""source_pdf"": ""national/2015-2016/Degradation.pdf"", ""page"": 78, ""state"": ""unknown"", ""year"": ""2015-2016"", ""theme"": ""Degradation""}, {""id"": 2, ""source_pdf"": ""national/2015-2016/Degradation.pdf"", ""page"": 34, ""state"": ""unknown"", ""year"": ""2015-2016"", ""theme"": ""Degradation""}, {""id"": 3, ""source_pdf"": ""states/Himachal_Pradesh/2005-2006/LULC/map.pdf"", ""page"": 1, ""state"": ""Himachal Pradesh"", ""year"": ""2005-2006"", ""theme"": ""LULC""}, {""id"": 4, ""source_pdf"": ""states/Himachal_Pradesh/2015-2016/Degradation/chart.pdf"", ""page"": 1, ""state"": ""Himachal Pradesh"", ""year"": ""2015-2016"", ""theme"": ""Degradation""}, {""id"": 5, ""source_pdf"": ""national/2015-2016/Degradation.pdf"", ""page"": 20, ""state"": ""unknown"", ""year"": ""2015-2016"", ""theme"": ""Degradation""}]","[{""status"": ""suspicious"", ""warning"": ""The source reports a geographical area of 0 hectares for Himachal Pradesh. This is implausible and may be a source-data error. Independent verification is needed."", ""source"": ""states/Himachal_Pradesh/2015-2016/Degradation/chart.pdf""}, {""warning"": ""This document-RAG answer contains numerical measurements that have not been independently verified against the structured database. Check the cited PDFs before relying on these values or comparisons.""}]"
+Q05,LULC,How much did crop land change in Kangra district between 1990 and 2015?,document_rag,document_rag,True,95.69,True,unsupported_year,,,"I’m sorry, but the provided sources do not contain any information on crop land area for Kangra district in 1990. The earliest year available in the excerpts is 2005‑06, and the latest is 2015‑16. Therefore, I cannot calculate the change between 1990 and 2015.","[{""id"": 1, ""source_pdf"": ""states/Himachal_Pradesh/2015-2016/LULC/stat.pdf"", ""page"": 1, ""state"": ""Himachal Pradesh"", ""year"": ""2015-2016"", ""theme"": ""LULC""}, {""id"": 2, ""source_pdf"": ""states/Himachal_Pradesh/2005-2006/LULC/stat.pdf"", ""page"": 1, ""state"": ""Himachal Pradesh"", ""year"": ""2005-2006"", ""theme"": ""LULC""}, {""id"": 3, ""source_pdf"": ""national/2015-2016/wasteland.pdf"", ""page"": 110, ""state"": ""unknown"", ""year"": ""2015-2016"", ""theme"": ""wasteland""}, {""id"": 4, ""source_pdf"": ""states/Himachal_Pradesh/2011-2012/LULC/stat.pdf"", ""page"": 1, ""state"": ""Himachal Pradesh"", ""year"": ""2011-2012"", ""theme"": ""LULC""}, {""id"": 5, ""source_pdf"": ""national/2015-2016/wasteland.pdf"", ""page"": 113, ""state"": ""unknown"", ""year"": ""2015-2016"", ""theme"": ""wasteland""}]","[{""status"": ""suspicious"", ""warning"": ""The Scrub Land statewide total is 3646.94 sq. km, but the sum of available district values is 2906.50 sq. km. Kangra's cell is blank. The difference of 740.44 sq. km must not be presented as a verified Kangra measurement."", ""source"": ""states/Himachal_Pradesh/2005-2006/LULC/stat.pdf""}]"

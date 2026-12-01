@@ -1,0 +1,12 @@
+id,theme,question,expected_route,actual_route,route_correct,response_time_seconds,api_success,reference_status,expected_change_sq_km,expected_percentage_change,answer,sources,warnings
+Q01,LULC,How much did urban built-up land increase in Gujarat between 2005 and 2015?,sql,sql,True,2.94,True,needs_pdf_verification,1281.72,87.18,"Builtup,Urban in Gujarat increased from 1,470.19 sq. km in 2005-2006 to 2,751.91 sq. km.
+
+Absolute change: +1,281.72 sq. km.
+Percentage change: +87.18%.","[{""id"": 1, ""source_pdf"": ""collection\\raw\\states\\Gujarat\\2005-2006\\LULC\\chart.pdf"", ""page"": null, ""state"": ""Gujarat"", ""year"": ""2005-2006"", ""theme"": ""LULC""}, {""id"": 2, ""source_pdf"": ""collection\\raw\\states\\Gujarat\\2015-2016\\LULC\\chart.pdf"", ""page"": null, ""state"": ""Gujarat"", ""year"": ""2015-2016"", ""theme"": ""LULC""}]",[]
+Q02,LULC,How much did crop land change in Kangra district between 2005 and 2015?,district_sql,district_sql,True,1.43,True,needs_pdf_verification,15.86,1.01,"Agriculture,Crop land in Kangra district, Himachal Pradesh, increased from 1,567.26 sq. km in 2005-2006 to 1,583.12 sq. km in 2015-2016.
+
+Absolute change: +15.86 sq. km.
+Percentage change: +1.01%.","[{""id"": 1, ""source_pdf"": ""collection/raw/states/Himachal_Pradesh/2005-2006/LULC/stat.pdf"", ""page"": null, ""state"": ""Himachal Pradesh"", ""year"": ""2005-2006"", ""theme"": ""LULC""}, {""id"": 2, ""source_pdf"": ""collection/raw/states/Himachal_Pradesh/2015-2016/LULC/stat.pdf"", ""page"": null, ""state"": ""Himachal Pradesh"", ""year"": ""2015-2016"", ""theme"": ""LULC""}]",[]
+Q03,Wasteland,What are the major types of wasteland in Gujarat?,document_rag,ERROR,False,2.3,False,needs_pdf_verification,,,500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/ask,[],[]
+Q04,Degradation,What are the major types of land degradation in Himachal Pradesh?,document_rag,ERROR,False,0.61,False,needs_pdf_verification,,,500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/ask,[],[]
+Q05,LULC,How much did crop land change in Kangra district between 1990 and 2015?,document_rag,ERROR,False,0.55,False,unsupported_year,,,500 Server Error: Internal Server Error for url: http://127.0.0.1:8000/ask,[],[]

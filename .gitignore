@@ -1,1 +1,33 @@
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment variables and secrets
 .env
+.env.*
+
+# IDE files
+.vscode/
+.idea/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Generated databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+*.tmp
+.DS_Store

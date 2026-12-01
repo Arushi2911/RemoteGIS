@@ -1,0 +1,121 @@
+state,year,theme,document_type,available,file_path
+Goa,2005-2006,Degradation,chart,True,collection\raw\states\Goa\2005-2006\Degradation\chart.pdf
+Goa,2005-2006,Degradation,map,True,collection\raw\states\Goa\2005-2006\Degradation\map.pdf
+Goa,2005-2006,Degradation,stat,False,
+Goa,2005-2006,LULC,chart,True,collection\raw\states\Goa\2005-2006\LULC\chart.pdf
+Goa,2005-2006,LULC,map,True,collection\raw\states\Goa\2005-2006\LULC\map.pdf
+Goa,2005-2006,LULC,stat,True,collection\raw\states\Goa\2005-2006\LULC\stat.pdf
+Goa,2005-2006,Wasteland,chart,False,
+Goa,2005-2006,Wasteland,map,False,
+Goa,2005-2006,Wasteland,stat,False,
+Goa,2008,Wasteland,chart,False,
+Goa,2008,Wasteland,map,False,
+Goa,2008,Wasteland,stat,False,
+Goa,2011-2012,Degradation,chart,False,
+Goa,2011-2012,Degradation,map,False,
+Goa,2011-2012,Degradation,stat,False,
+Goa,2011-2012,LULC,chart,True,collection\raw\states\Goa\2011-2012\LULC\chart.pdf
+Goa,2011-2012,LULC,map,True,collection\raw\states\Goa\2011-2012\LULC\map.pdf
+Goa,2011-2012,LULC,stat,True,collection\raw\states\Goa\2011-2012\LULC\stat.pdf
+Goa,2011-2012,Wasteland,chart,False,
+Goa,2011-2012,Wasteland,map,False,
+Goa,2011-2012,Wasteland,stat,False,
+Goa,2015-2016,Degradation,chart,True,collection\raw\states\Goa\2015-2016\Degradation\chart.pdf
+Goa,2015-2016,Degradation,map,True,collection\raw\states\Goa\2015-2016\Degradation\map.pdf
+Goa,2015-2016,Degradation,stat,False,
+Goa,2015-2016,LULC,chart,True,collection\raw\states\Goa\2015-2016\LULC\chart.pdf
+Goa,2015-2016,LULC,map,False,
+Goa,2015-2016,LULC,stat,False,
+Goa,2015-2016,Wasteland,chart,False,
+Goa,2015-2016,Wasteland,map,True,collection\raw\states\Goa\2015-2016\Wasteland\map.pdf
+Goa,2015-2016,Wasteland,stat,False,
+Gujarat,2005-2006,Degradation,chart,True,collection\raw\states\Gujarat\2005-2006\Degradation\chart.pdf
+Gujarat,2005-2006,Degradation,map,True,collection\raw\states\Gujarat\2005-2006\Degradation\map.pdf
+Gujarat,2005-2006,Degradation,stat,False,
+Gujarat,2005-2006,LULC,chart,True,collection\raw\states\Gujarat\2005-2006\LULC\chart.pdf
+Gujarat,2005-2006,LULC,map,True,collection\raw\states\Gujarat\2005-2006\LULC\map.pdf
+Gujarat,2005-2006,LULC,stat,True,collection\raw\states\Gujarat\2005-2006\LULC\stat.pdf
+Gujarat,2005-2006,Wasteland,chart,False,
+Gujarat,2005-2006,Wasteland,map,False,
+Gujarat,2005-2006,Wasteland,stat,False,
+Gujarat,2008,Wasteland,chart,True,collection\raw\states\Gujarat\2008\Wasteland\chart.pdf
+Gujarat,2008,Wasteland,map,True,collection\raw\states\Gujarat\2008\Wasteland\map.pdf
+Gujarat,2008,Wasteland,stat,False,
+Gujarat,2011-2012,Degradation,chart,False,
+Gujarat,2011-2012,Degradation,map,False,
+Gujarat,2011-2012,Degradation,stat,False,
+Gujarat,2011-2012,LULC,chart,True,collection\raw\states\Gujarat\2011-2012\LULC\chart.pdf
+Gujarat,2011-2012,LULC,map,True,collection\raw\states\Gujarat\2011-2012\LULC\map.pdf
+Gujarat,2011-2012,LULC,stat,True,collection\raw\states\Gujarat\2011-2012\LULC\stat.pdf
+Gujarat,2011-2012,Wasteland,chart,False,
+Gujarat,2011-2012,Wasteland,map,False,
+Gujarat,2011-2012,Wasteland,stat,False,
+Gujarat,2015-2016,Degradation,chart,True,collection\raw\states\Gujarat\2015-2016\Degradation\chart.pdf
+Gujarat,2015-2016,Degradation,map,True,collection\raw\states\Gujarat\2015-2016\Degradation\map.pdf
+Gujarat,2015-2016,Degradation,stat,False,
+Gujarat,2015-2016,LULC,chart,True,collection\raw\states\Gujarat\2015-2016\LULC\chart.pdf
+Gujarat,2015-2016,LULC,map,True,collection\raw\states\Gujarat\2015-2016\LULC\map.pdf
+Gujarat,2015-2016,LULC,stat,True,collection\raw\states\Gujarat\2015-2016\LULC\stat.pdf
+Gujarat,2015-2016,Wasteland,chart,True,collection\raw\states\Gujarat\2015-2016\Wasteland\chart.pdf
+Gujarat,2015-2016,Wasteland,map,True,collection\raw\states\Gujarat\2015-2016\Wasteland\map.pdf
+Gujarat,2015-2016,Wasteland,stat,False,
+Himachal Pradesh,2005-2006,Degradation,chart,False,
+Himachal Pradesh,2005-2006,Degradation,map,True,collection\raw\states\Himachal_Pradesh\2005-2006\Degradation\map.pdf
+Himachal Pradesh,2005-2006,Degradation,stat,True,collection\raw\states\Himachal_Pradesh\2005-2006\Degradation\stat.pdf
+Himachal Pradesh,2005-2006,LULC,chart,True,collection\raw\states\Himachal_Pradesh\2005-2006\LULC\chart.pdf
+Himachal Pradesh,2005-2006,LULC,map,True,collection\raw\states\Himachal_Pradesh\2005-2006\LULC\map.pdf
+Himachal Pradesh,2005-2006,LULC,stat,True,collection\raw\states\Himachal_Pradesh\2005-2006\LULC\stat.pdf
+Himachal Pradesh,2005-2006,Wasteland,chart,False,
+Himachal Pradesh,2005-2006,Wasteland,map,False,
+Himachal Pradesh,2005-2006,Wasteland,stat,False,
+Himachal Pradesh,2008,Wasteland,chart,True,collection\raw\states\Himachal_Pradesh\2008\Wasteland\chart.pdf
+Himachal Pradesh,2008,Wasteland,map,True,collection\raw\states\Himachal_Pradesh\2008\Wasteland\map.pdf
+Himachal Pradesh,2008,Wasteland,stat,False,
+Himachal Pradesh,2011-2012,Degradation,chart,False,
+Himachal Pradesh,2011-2012,Degradation,map,False,
+Himachal Pradesh,2011-2012,Degradation,stat,False,
+Himachal Pradesh,2011-2012,LULC,chart,True,collection\raw\states\Himachal_Pradesh\2011-2012\LULC\chart.pdf
+Himachal Pradesh,2011-2012,LULC,map,True,collection\raw\states\Himachal_Pradesh\2011-2012\LULC\map.pdf
+Himachal Pradesh,2011-2012,LULC,stat,True,collection\raw\states\Himachal_Pradesh\2011-2012\LULC\stat.pdf
+Himachal Pradesh,2011-2012,Wasteland,chart,False,
+Himachal Pradesh,2011-2012,Wasteland,map,False,
+Himachal Pradesh,2011-2012,Wasteland,stat,False,
+Himachal Pradesh,2015-2016,Degradation,chart,False,
+Himachal Pradesh,2015-2016,Degradation,map,True,collection\raw\states\Himachal_Pradesh\2015-2016\Degradation\map.pdf
+Himachal Pradesh,2015-2016,Degradation,stat,True,collection\raw\states\Himachal_Pradesh\2015-2016\Degradation\stat.pdf
+Himachal Pradesh,2015-2016,LULC,chart,True,collection\raw\states\Himachal_Pradesh\2015-2016\LULC\chart.pdf
+Himachal Pradesh,2015-2016,LULC,map,True,collection\raw\states\Himachal_Pradesh\2015-2016\LULC\map.pdf
+Himachal Pradesh,2015-2016,LULC,stat,True,collection\raw\states\Himachal_Pradesh\2015-2016\LULC\stat.pdf
+Himachal Pradesh,2015-2016,Wasteland,chart,True,collection\raw\states\Himachal_Pradesh\2015-2016\Wasteland\chart.pdf
+Himachal Pradesh,2015-2016,Wasteland,map,True,collection\raw\states\Himachal_Pradesh\2015-2016\Wasteland\map.pdf
+Himachal Pradesh,2015-2016,Wasteland,stat,False,
+Tamil Nadu,2005-2006,Degradation,chart,True,collection\raw\states\Tamil_Nadu\2005-2006\Degradation\chart.pdf
+Tamil Nadu,2005-2006,Degradation,map,True,collection\raw\states\Tamil_Nadu\2005-2006\Degradation\map.pdf
+Tamil Nadu,2005-2006,Degradation,stat,False,
+Tamil Nadu,2005-2006,LULC,chart,True,collection\raw\states\Tamil_Nadu\2005-2006\LULC\chart.pdf
+Tamil Nadu,2005-2006,LULC,map,True,collection\raw\states\Tamil_Nadu\2005-2006\LULC\map.pdf
+Tamil Nadu,2005-2006,LULC,stat,True,collection\raw\states\Tamil_Nadu\2005-2006\LULC\stat.pdf
+Tamil Nadu,2005-2006,Wasteland,chart,False,
+Tamil Nadu,2005-2006,Wasteland,map,False,
+Tamil Nadu,2005-2006,Wasteland,stat,False,
+Tamil Nadu,2008,Wasteland,chart,True,collection\raw\states\Tamil_Nadu\2008\Wasteland\chart.pdf
+Tamil Nadu,2008,Wasteland,map,True,collection\raw\states\Tamil_Nadu\2008\Wasteland\map.pdf
+Tamil Nadu,2008,Wasteland,stat,False,
+Tamil Nadu,2011-2012,Degradation,chart,False,
+Tamil Nadu,2011-2012,Degradation,map,False,
+Tamil Nadu,2011-2012,Degradation,stat,False,
+Tamil Nadu,2011-2012,LULC,chart,True,collection\raw\states\Tamil_Nadu\2011-2012\LULC\chart.pdf
+Tamil Nadu,2011-2012,LULC,map,True,collection\raw\states\Tamil_Nadu\2011-2012\LULC\map.pdf
+Tamil Nadu,2011-2012,LULC,stat,True,collection\raw\states\Tamil_Nadu\2011-2012\LULC\stat.pdf
+Tamil Nadu,2011-2012,Wasteland,chart,False,
+Tamil Nadu,2011-2012,Wasteland,map,False,
+Tamil Nadu,2011-2012,Wasteland,stat,False,
+Tamil Nadu,2015-2016,Degradation,chart,True,collection\raw\states\Tamil_Nadu\2015-2016\Degradation\chart.pdf
+Tamil Nadu,2015-2016,Degradation,map,True,collection\raw\states\Tamil_Nadu\2015-2016\Degradation\map.pdf
+Tamil Nadu,2015-2016,Degradation,stat,False,
+Tamil Nadu,2015-2016,LULC,chart,True,collection\raw\states\Tamil_Nadu\2015-2016\LULC\chart.pdf
+Tamil Nadu,2015-2016,LULC,map,True,collection\raw\states\Tamil_Nadu\2015-2016\LULC\map.pdf
+Tamil Nadu,2015-2016,LULC,stat,True,collection\raw\states\Tamil_Nadu\2015-2016\LULC\stat.pdf
+Tamil Nadu,2015-2016,Wasteland,chart,True,collection\raw\states\Tamil_Nadu\2015-2016\Wasteland\chart.pdf
+Tamil Nadu,2015-2016,Wasteland,map,True,collection\raw\states\Tamil_Nadu\2015-2016\Wasteland\map.pdf
+Tamil Nadu,2015-2016,Wasteland,stat,False,
